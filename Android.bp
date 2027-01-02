@@ -7,6 +7,11 @@ android_app_import {
     package_name: "app.grapheneos.nearbyshare.awdl",
     preprocessed: true,
 
+    dex_preopt: {
+        // no code
+        enabled: false,
+    },
+
     required: [
         "privapp-permissions_app.grapheneos.nearbyshare.awdl.xml",
         "etc_default-permissions_app.grapheneos.nearbyshare.awdl.xml",
